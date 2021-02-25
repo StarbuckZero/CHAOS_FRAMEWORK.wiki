@@ -5,4 +5,4 @@ The CHAOS Framework is written in [Haxe](https://haxe.org/) using [OpenFL](https
 * The framework comes with a UI classes for Desktop and Mobile.
 * A Sound Manager where you can play, loop and cross-fade sound. 
 * Canvas for drawing 2D objects, loading images and playing animations made from tiles.
-* A Engine that takes in JSON that will create everything that was listed above on the fly.
+* A Engine that takes in JSON that will do everything that was listed above on the fly.
