@@ -32,4 +32,26 @@ Then the only thing left to do is add it to the display.
 
 `addChild(backButton)`;
 
+
+This is what your code should look like once it's all said and done:
+
+```
+package;
+
+import com.chaos.ui.Button;
+import openfl.display.Sprite;
+
+class Main extends Sprite {
+
+    public function new () {
+
+        super ();
+
+        var button:Button = new Button({"width":300,"height":30,"text":"My Button"});
+        addChild(backButton);
+    }
+
+}
+```
+
 There you go, that is all you need to display a UI Component on the screen. As you can see the Button class take an object in the constructor. The reason for this is to cut back on redrawing the component every time something is changed. Next I'll go into detail on how the components work and how you can update more properties. 
