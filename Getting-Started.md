@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-As of right now the framework is still in beta and I will update this page once it's not. The goal is to make it so you can do an `haxelib install chaosframework` but right now you'll have to clone or download the latest build from master. Now I make it a point to make sure nothing is broken before pushing anything to master. So I think it would be wise to pull down from the master branch over downloading a zip file. 
+You can install the CHAOS Framework with the following command `haxelib install chaos-framework`. 
 
 ## Create Project
 
@@ -14,9 +14,11 @@ Next create the project using the following command.
 
 `openfl create project <name of project>`
 
-Just make sure you replace _<name of project>_ with the name of your new project. Then go into your project.xml file and make sure you import the CHAOS Framework. The following is the path I use for my projects.
+Now go into your project.xml file and make sure you import the CHAOS Framework and Actuate Tween library.
 
-`<source path="../FRAMEWORK/CHAOS_FRAMEWORK" />`
+`<haxelib name="chaos-framework" />`
+
+`<haxelib name="actuate" />`
 
 ## Create a button
 
