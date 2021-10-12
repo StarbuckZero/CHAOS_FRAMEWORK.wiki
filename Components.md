@@ -30,6 +30,6 @@ The reason for this so there isn't a draw call every time a value is changed. Th
 
 # Showcase
 
-I wanted you to get a better understanding of how the components really work but if you need an example there is always the Showcase I also have. There is an example of just about every component that you copy and paste. 
+I wanted you to get a better understanding of how the components really work check out the [SHOWCASE](https://github.com/StarbuckZero/CHAOS_SHOWCASE). There is an example of just about every component that you copy and paste. 
 
 
